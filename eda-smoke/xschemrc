@@ -1,0 +1,18 @@
+set project_dir [file dirname [file normalize [info script]]]
+set tools_dir [file normalize [file join $project_dir .. .eda-tools]]
+set env(PDK_ROOT) [file join $tools_dir pdk]
+set env(PDK) sky130A
+set pdk_xschem [file join $env(PDK_ROOT) $env(PDK) libs.tech xschem]
+source [file join $pdk_xschem xschemrc]
+unset -nocomplain bespice_listen_port
+set git_tools {C:/Program Files/Git/usr/bin}
+if {[auto_execok awk] eq {} && [file isfile [file join $git_tools awk.exe]]} {
+    append env(PATH) ";$git_tools"
+}
+append env(PATH) ";[file join $tools_dir ngspice Spice64 bin]"
+# Windows separates library paths with semicolons because drive paths contain colons.
+set xschem_symbols [file join $XSCHEM_SHAREDIR xschem_library]
+set library_dirs [list $project_dir $xschem_symbols \
+    [file join $xschem_symbols devices] $pdk_xschem]
+set XSCHEM_LIBRARY_PATH [join $library_dirs ";"]
+set netlist_dir $project_dir

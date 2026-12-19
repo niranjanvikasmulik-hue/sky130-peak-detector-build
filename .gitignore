@@ -1,0 +1,8 @@
+/.eda-tools/
+/Hands-on Guides/
+*.log
+*.raw
+*.spice
+*-dc.txt
+*.pdf
+*~
