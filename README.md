@@ -1,6 +1,6 @@
-# Sky130 Xschem Inverter Lab
+# Sky130 Peak Detector Build
 
-A transistor-level CMOS inverter built with Sky130A, Xschem 3.4.7, and ngspice 47. The first milestone covers the 6–7 December toolchain and inverter exercise.
+My hands-on reproduction of a Sky130A peak detector with Xschem 3.4.7 and ngspice 47. I am building and verifying the circuit in stages. The 6–7 December milestone verifies the toolchain with a transistor-level CMOS inverter before work moves to the peak detector.
 
 ## Source files
 
