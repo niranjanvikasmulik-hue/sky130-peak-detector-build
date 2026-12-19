@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="760" height="488" preserveAspectRatio="xMinYMin meet" viewBox="0 0 760 488" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="760" height="488"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-488)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="760" height="488" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="55" y="444" style="font-family: Helvetica-Bold; font-size: 21px;fill: rgb(8%,19%,29%); stroke:none;" transform="translate(0,888) scale(1,-1)">Sky130A CMOS inverter DC transfer curve</text>
+			<text x="55" y="418" style="font-family: Times-Roman; font-size: 12px;fill: rgb(27%,36%,45%); stroke:none;" transform="translate(0,836) scale(1,-1)">TT, 27 °C  |  1.8 V supply  |  181 samples at 10 mV intervals</text>
+			<path d="M 85,69 L 85,380 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="78.125" y="50" style="font-family: Times-Roman; font-size: 11px;fill: rgb(27%,36%,45%); stroke:none;" transform="translate(0,100) scale(1,-1)">0.0</text>
+			<path d="M 187.5,69 L 187.5,380 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="180.625" y="50" style="font-family: Times-Roman; font-size: 11px;fill: rgb(27%,36%,45%); stroke:none;" transform="translate(0,100) scale(1,-1)">0.3</text>
+			<path d="M 290,69 L 290,380 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="283.125" y="50" style="font-family: Times-Roman; font-size: 11px;fill: rgb(27%,36%,45%); stroke:none;" transform="translate(0,100) scale(1,-1)">0.6</text>
+			<path d="M 392.5,69 L 392.5,380 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="385.625" y="50" style="font-family: Times-Roman; font-size: 11px;fill: rgb(27%,36%,45%); stroke:none;" transform="translate(0,100) scale(1,-1)">0.9</text>
+			<path d="M 495,69 L 495,380 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="488.125" y="50" style="font-family: Times-Roman; font-size: 11px;fill: rgb(27%,36%,45%); stroke:none;" transform="translate(0,100) scale(1,-1)">1.2</text>
+			<path d="M 597.5,69 L 597.5,380 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="590.625" y="50" style="font-family: Times-Roman; font-size: 11px;fill: rgb(27%,36%,45%); stroke:none;" transform="translate(0,100) scale(1,-1)">1.5</text>
+			<path d="M 700,69 L 700,380 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="693.125" y="50" style="font-family: Times-Roman; font-size: 11px;fill: rgb(27%,36%,45%); stroke:none;" transform="translate(0,100) scale(1,-1)">1.8</text>
+			<path d="M 85,69 L 700,69 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="71.5" y="65.0" style="font-family: Times-Roman; font-size: 11px;fill: rgb(27%,36%,45%); stroke:none;" transform="translate(0,130) scale(1,-1)">0</text>
+			<path d="M 85,144.648649 L 700,144.648649 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="57.75" y="140.64864864864865" style="font-family: Times-Roman; font-size: 11px;fill: rgb(27%,36%,45%); stroke:none;" transform="translate(0,281) scale(1,-1)">0.45</text>
+			<path d="M 85,220.297297 L 700,220.297297 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="63.25" y="216.29729729729732" style="font-family: Times-Roman; font-size: 11px;fill: rgb(27%,36%,45%); stroke:none;" transform="translate(0,432) scale(1,-1)">0.9</text>
+			<path d="M 85,295.945946 L 700,295.945946 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="57.75" y="291.94594594594594" style="font-family: Times-Roman; font-size: 11px;fill: rgb(27%,36%,45%); stroke:none;" transform="translate(0,583) scale(1,-1)">1.35</text>
+			<path d="M 85,371.594595 L 700,371.594595 Z" style="stroke: rgb(86%,90%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="63.25" y="367.59459459459464" style="font-family: Times-Roman; font-size: 11px;fill: rgb(27%,36%,45%); stroke:none;" transform="translate(0,735) scale(1,-1)">1.8</text>
+			<path d="M 85,69 L 700,69 Z" style="stroke: rgb(27%,36%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 85,69 L 85,380 Z" style="stroke: rgb(27%,36%,45%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="333.826" y="22" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(8%,19%,29%); stroke:none;" transform="translate(0,44) scale(1,-1)">Input voltage VIN (V)</text>
+			<g transform=" matrix(0,1,-1,0,24,224.5)">
+				<text x="-70.33800000000001" y="0" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(8%,19%,29%); stroke:none;" transform="translate(0,0) scale(1,-1)">Output voltage VOUT (V)</text>
+			</g>
+			<path d="M 85,220.297297 L 700,220.297297 Z" style="stroke: rgb(27%,36%,45%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 4;"/>
+			<polyline points="85 371.5946, 88.41667 371.6092, 91.83333 371.6085, 95.25 371.5947, 98.66667 371.5946, 102.0833 371.5946, 105.5 371.5946, 108.9167 371.5946, 112.3333 371.5946, 115.75 371.5946, 119.1667 371.5946, 122.5833 371.5946, 126 371.5946, 129.4167 371.5946, 132.8333 371.5946, 136.25 371.5946, 139.6667 371.5946, 143.0833 371.5946, 146.5 371.5946, 149.9167 371.5946, 153.3333 371.5946, 156.75 371.5946, 160.1667 371.5946, 163.5833 371.5946, 167 371.5946, 170.4167 371.5946, 173.8333 371.5945, 177.25 371.5945, 180.6667 371.5945, 184.0833 371.5945, 187.5 371.5944, 190.9167 371.5944, 194.3333 371.5943, 197.75 371.5942, 201.1667 371.5941, 204.5833 371.594, 208 371.5938, 211.4167 371.5936, 214.8333 371.5932, 218.25 371.5928, 221.6667 371.5923, 225.0833 371.5916, 228.5 371.5907, 231.9167 371.5895, 235.3333 371.588, 238.75 371.5859, 242.1667 371.5833, 245.5833 371.5799, 249 371.5756, 252.4167 371.5699, 255.8333 371.5625, 259.25 371.553, 262.6667 371.5407, 266.0833 371.525, 269.5 371.5048, 272.9167 371.4789, 276.3333 371.4459, 279.75 371.4039, 283.1667 371.3506, 286.5833 371.2833, 290 371.1985, 293.4167 371.0923, 296.8333 370.9595, 300.25 370.7945, 303.6667 370.5901, 307.0833 370.3382, 310.5 370.029, 313.9167 369.6511, 317.3333 369.191, 320.75 368.6329, 324.1667 367.9581, 327.5833 367.144, 331 366.1637, 334.4167 364.9838, 337.8333 363.5622, 341.25 361.844, 344.6667 359.7548, 348.0833 357.1879, 351.5 353.978, 354.9167 349.8417, 358.3333 344.2104, 361.75 335.6677, 365.1667 320.9079, 368.5833 300.8397, 372 279.5347, 375.4167 257.9096, 378.8333 236.2936, 382.25 214.8615, 385.6667 193.7332, 389.0833 173.0213, 392.5 152.8787, 395.9167 133.5953, 399.3333 115.8755, 402.75 101.5997, 406.1667 92.86445, 409.5833 87.94384, 413 84.68862, 416.4167 82.29868, 419.8333 80.41669, 423.25 78.88189, 426.6667 77.60054, 430.0833 76.51311, 433.5 75.57924, 436.9167 74.77012, 440.3333 74.06442, 443.75 73.44585, 447.1667 72.90165, 450.5833 72.4216, 454 71.99739, 457.4167 71.62215, 460.8333 71.29011, 464.25 70.99638, 467.6667 70.73673, 471.0833 70.50751, 474.5 70.30548, 477.9167 70.12781, 481.3333 69.97193, 484.75 69.83554, 488.1667 69.71656, 491.5833 69.6131, 495 69.52343, 498.4167 69.44596, 501.8333 69.37927, 505.25 69.32205, 508.6667 69.27309, 512.0833 69.23134, 515.5 69.19582, 518.9167 69.16568, 522.3333 69.14015, 525.75 69.11857, 529.1667 69.10034, 532.5833 69.08496, 536 69.07199, 539.4167 69.06106, 542.8333 69.05184, 546.25 69.04406, 549.6667 69.03749, 553.0833 69.03194, 556.5 69.02724, 559.9167 69.02326, 563.3333 69.01989, 566.75 69.01702, 570.1667 69.01458, 573.5833 69.01251, 577 69.01073, 580.4167 69.00922, 583.8333 69.00793, 587.25 69.00682, 590.6667 69.00587, 594.0833 69.00506, 597.5 69.00436, 600.9167 69.00375, 604.3333 69.00324, 607.75 69.00279, 611.1667 69.00241, 614.5833 69.00208, 618 69.00179, 621.4167 69.00154, 624.8333 69.00133, 628.25 69.00115, 631.6667 69.00099, 635.0833 69.00085, 638.5 69.00073, 641.9167 69.00063, 645.3333 69.00054, 648.75 69.00046, 652.1667 69.0004, 655.5833 69.00034, 659 69.00029, 662.4167 69.00025, 665.8333 69.00021, 669.25 69.00018, 672.6667 69.00015, 676.0833 69.00013, 679.5 69.00011, 682.9167 69.00009, 686.3333 69.00008, 689.75 69.00006, 693.1667 69.00005, 696.5833 69.00004, 700 69.00004" style="stroke: rgb(3%,44%,41%); stroke-linecap: butt; stroke-width: 3; fill: None; fill-rule: evenodd;"/>
+			<circle cx="381.38353333333333" cy="220.29729729729732" r="4.5" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,44%,41%); fill-rule: evenodd;"/>
+			<text x="396.38353333333333" y="233.29729729729732" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(8%,19%,29%); stroke:none;" transform="translate(0,466) scale(1,-1)">VOUT = 0.9 V at VIN = 0.867 V</text>
+		</g>
+	</g>
+</svg>
