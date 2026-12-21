@@ -1,0 +1,16 @@
+{
+  "vin_peak": 1.8,
+  "vhold_baseline": 0.60726,
+  "vhold_at_read": 1.79892,
+  "vhold_late": 1.79891,
+  "first_hold_max": 1.79991,
+  "smaller_before_reset": 1.7989,
+  "vhold_during_reset": 6.31803e-09,
+  "vhold_at_low_peak": 0.799059,
+  "avdd_idle": -7.34464e-05,
+  "capture_error_mv": 1.081,
+  "hold_drift_mv": 0.014,
+  "smaller_disturbance_mv": 0.007,
+  "low_peak_error_mv": 0.9413,
+  "avdd_idle_ua": 73.44641
+}

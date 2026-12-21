@@ -1,0 +1,16 @@
+No. of Data Rows : 35585
+vin_peak            =  1.80000e+00 at=  8.00000e-05
+vhold_baseline      =  6.07211e-01
+vhold_at_read       =  1.79886e+00
+vhold_late          =  1.79885e+00
+first_hold_max      =  1.79986e+00 at=  8.00150e-05
+smaller_before_reset=  1.79884e+00
+vhold_during_reset  =  -3.11727e-09
+vhold_at_low_peak   =  7.99057e-01
+avdd_idle           =  -7.34464e-05
+capture_error_mv = 1.137000e+00
+hold_drift_mv = 1.300000e-02
+smaller_disturbance_mv = 7.000000e-03
+low_peak_error_mv = 9.429000e-01
+avdd_idle_ua = 7.344641e+01
+ngspice-47 done

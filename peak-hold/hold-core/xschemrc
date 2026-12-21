@@ -1,0 +1,16 @@
+set project_dir [file dirname [file normalize [info script]]]
+if {![info exists env(SKY130A_DIR)] || $env(SKY130A_DIR) eq ""} {
+    error "Set SKY130A_DIR to the installed sky130A PDK directory."
+}
+set pdk_dir [file normalize $env(SKY130A_DIR)]
+set env(PDK_ROOT) [file dirname $pdk_dir]
+set env(PDK) [file tail $pdk_dir]
+set pdk_symbols [file join $pdk_dir libs.tech xschem]
+source [file join $pdk_symbols xschemrc]
+unset -nocomplain bespice_listen_port
+set separator ":"
+if {$tcl_platform(platform) eq "windows"} { set separator ";" }
+set builtin [file join $XSCHEM_SHAREDIR xschem_library]
+set XSCHEM_LIBRARY_PATH [join [list $project_dir $builtin \
+    [file join $builtin devices] $pdk_symbols] $separator]
+set netlist_dir $project_dir
